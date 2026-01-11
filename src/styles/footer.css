@@ -1,0 +1,18 @@
+.app-footer {
+  background: #020617;
+  border-top: 1px solid #1e293b;
+  padding: 18px 12px;
+  text-align: center;
+}
+
+.app-footer p {
+  color: #9ca3af;
+  font-size: 0.9rem;
+  letter-spacing: 0.4px;
+  transition: color 0.3s ease;
+}
+
+/* subtle premium hover */
+.app-footer p:hover {
+  color: #facc15; /* soft gold */
+}

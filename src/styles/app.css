@@ -1,0 +1,22 @@
+.app-container {
+  max-width: 750px;
+  margin: 60px auto;
+  padding: 40px 50px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.app-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #2a2a2a;
+  margin-bottom: 12px;
+}
+
+.app-subtitle {
+  font-size: 1rem;
+  color: #616161;
+  margin-bottom: 35px;
+}

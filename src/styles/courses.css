@@ -1,0 +1,137 @@
+/* Page container */
+.courses-container {
+  padding: 40px 60px;
+  background: linear-gradient(to bottom, #f8fafc, #ffffff);
+  min-height: 100vh;
+}
+
+/* Page title */
+.courses-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Loading text */
+.loading {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 30px;
+}
+
+/* Each skill section */
+.skill-section {
+  margin-bottom: 50px;
+  padding-bottom: 20px;
+  border-bottom: 1px dashed #e5e7eb;
+}
+
+/* Skill heading */
+.skill-name {
+  font-size: 1.45rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Course cards wrapper */
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  /* ✅ 2 cards per row */
+  gap: 28px;
+}
+
+
+/* Course card */
+.course-card {
+  background: linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, #3b82f6, #9333ea) border-box;
+  border: 2px solid transparent;
+  border-radius: 18px;
+  padding: 22px 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  position: relative;
+}
+
+/* Hover effect */
+.course-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 45px rgba(59, 130, 246, 0.25);
+}
+
+
+/* Course title */
+.course-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+/* Course details */
+.course-detail {
+  color: #4b5563;
+  margin: 6px 0;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Watch button */
+.course-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 11px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+/* Button hover */
+.course-btn:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: scale(1.04);
+  text-decoration:none;
+}
+
+/* No courses box (IMPORTANT requirement) */
+.no-courses {
+  width: 100%;
+  max-width: 420px;
+  padding: 16px 20px;
+  border: 1.5px dashed #ef4444;
+  border-radius: 12px;
+  background: #fff5f5;
+  color: #b91c1c;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-top: 10px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .courses-container {
+    padding: 30px 20px;
+  }
+
+  .course-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,182 @@
+.app-header {
+  width: 100%;
+  background: linear-gradient(90deg, #020617, #0b1220);
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #cbd5f5;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: #facc15; /* gold hover */
+  text-decoration:none;
+}
+
+.header-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.header-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.4);
+}
+
+.header-btn.outline {
+  background: transparent;
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+}
+
+.header-btn.outline:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+/* ---------- PROFILE DROPDOWN ---------- */
+
+/* PROFILE WRAPPER */
+.profile-wrapper {
+  position: relative;
+  margin-left: 16px;
+}
+
+/* PROFILE CIRCLE */
+.profile-circle {
+  width: 46px;                 /* ⬆️ increased size */
+  height: 46px;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid #38bdf8;
+  background: linear-gradient(135deg, #020617, #020617);
+
+  transition: all 0.3s ease;
+}
+
+/* IMAGE INSIDE */
+.profile-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INITIAL LETTER */
+.profile-circle span {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: white;
+}
+
+/* HOVER EFFECT */
+.profile-circle:hover {
+  transform: scale(1.6);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.6);
+  background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 58px;
+  right: 0;
+  width: 180px;
+
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+
+  padding: 10px;
+  z-index: 100;
+}
+
+/* USER NAME */
+.profile-name {
+  font-weight: 600;
+  color: #e5e7eb;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* DROPDOWN ITEMS */
+.dropdown-item {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  background: transparent;
+  border: none;
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.2s;
+  text-align: left;
+}
+
+.dropdown-item:hover {
+  background: #1e293b;
+}
+
+/* LOGOUT */
+.dropdown-item.logout {
+  color: #f87171;
+}
+
+.dropdown-item.logout:hover {
+  background: rgba(248, 113, 113, 0.15);
+}
+
+.profile-dropdown {
+  animation: dropFade 0.25s ease-out;
+}
+
+@keyframes dropFade {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

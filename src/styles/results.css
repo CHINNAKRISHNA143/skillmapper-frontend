@@ -1,0 +1,205 @@
+/* -------------------------
+   RESULTS PAGE LAYOUT
+------------------------- */
+
+.results-container {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.results-title {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #2a2a2a;
+  font-weight: 600;
+}
+
+/* -------------------------
+   SORTING
+------------------------- */
+
+.sorting-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.sort-btn {
+  background: #2a7bf6;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.sort-btn:hover {
+  background: #1b5ec3;
+}
+
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background: white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  width: 150px;
+  border: 1px solid #e2e8f0;
+  z-index: 10;
+}
+
+.dropdown-item {
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: #1f2937;
+}
+
+.dropdown-item:hover {
+  background: #eef4ff;
+  color: #2563eb;
+}
+
+/* -------------------------
+   RESULTS LIST
+------------------------- */
+
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* -------------------------
+   RESULT CARD
+------------------------- */
+
+.result-card {
+  background: #ffffff;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
+}
+
+.result-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.role-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* -------------------------
+   SKILLS SECTIONS
+------------------------- */
+
+.required-skills,
+.matched-skills,
+.missing-skills {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.required-skills strong {
+  color: #f59e0b; /* amber */
+}
+
+.matched-skills strong {
+  color: #22c55e; /* green */
+}
+
+.missing-skills strong {
+  color: #ef4444; /* red */
+}
+
+.pill-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.pill {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  border: 1px solid;
+}
+
+/* Pill types */
+.pill-required {
+  background: #fff4d6;
+  border-color: #ffcb47;
+  color: #8a5a00;
+}
+
+.pill-match {
+  background: #d9f6e4;
+  border-color: #4caf50;
+  color: #2a7f32;
+}
+
+.pill-missing {
+  background: #ffe3e3;
+  border-color: #ff6b6b;
+  color: #b80000;
+}
+
+/* -------------------------
+   SCORE
+------------------------- */
+
+.score {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #2a7bf6;
+  font-size: 0.95rem;
+}
+
+/* -------------------------
+   ACTION BUTTONS
+------------------------- */
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.find-jobs-btn,
+.view-courses-btn {
+  background: #0056ff;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+.find-jobs-btn:hover,
+.view-courses-btn:hover {
+  background: #003fcc;
+  transform: translateY(-2px);
+}
