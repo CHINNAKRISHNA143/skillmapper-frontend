@@ -36,7 +36,7 @@ function Register() {
     try {
       setLoading(true);
 
-      const res = await fetch("http://localhost:8080/api/auth/register", {
+      const res = await fetch("https://skillmapper-backend-9fsg.onrender.com/api/auth/register", {
         method: "POST",
         body: formData
       });

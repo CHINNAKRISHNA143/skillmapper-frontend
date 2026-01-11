@@ -15,7 +15,7 @@ function CoursesPage() {
     try {
       setLoading(true);
 
-      const response = await fetch("http://localhost:8080/api/courses/recommend", {
+      const response = await fetch("https://skillmapper-backend-9fsg.onrender.com/api/courses/recommend", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ skills }), // send selected skills

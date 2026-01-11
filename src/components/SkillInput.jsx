@@ -39,7 +39,7 @@ function SkillInput({ setResults }) {
     const formData = new FormData();
     formData.append("file", file);
 
-    const res = await fetch("http://localhost:8080/api/resume/upload", {
+    const res = await fetch("https://skillmapper-backend-9fsg.onrender.com/api/resume/upload", {
       method: "POST",
       body: formData,
     });
@@ -67,7 +67,7 @@ function SkillInput({ setResults }) {
       return;
     }
     setSkills(skills);
-    const response = await fetch("http://localhost:8080/api/skills/match", {
+    const response = await fetch("https://skillmapper-backend-9fsg.onrender.com/api/skills/match", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ skills }),

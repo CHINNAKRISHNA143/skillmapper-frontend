@@ -23,7 +23,7 @@ function JobsPage() {
   const fetchJobs = async (pageNo = 1) => {
     setLoading(true);
     try {
-      const res = await fetch("http://localhost:8080/api/jobs/search", {
+      const res = await fetch("https://skillmapper-backend-9fsg.onrender.com/api/jobs/search", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
